@@ -1,0 +1,35 @@
+body {
+  background: #171717;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+h1 {
+  color: #ff4d6d;
+  font-size: 32px;
+}
+
+p {
+  color: #cccccc;
+  font-size: 18px;
+}
+.mode-selector {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.mode-selector button {
+  background: #292929;
+  color: white;
+  border: 1px solid #ff4d6d;
+  padding: 10px 22px;
+  border-radius: 20px;
+}
+
+.mode-selector button:focus {
+  background: #ff4d6d;
+}
